@@ -121,6 +121,7 @@ export const toolIcons: Record<string, LucideIcon> = {
   "image-to-ico": AppWindow,
   "svg-to-png": FileCode,
   "image-converter": RefreshCw,
+  "image-metadata-editor": Tags,
 
   // Utilities
   "word-counter": FileText,

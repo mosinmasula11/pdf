@@ -25,6 +25,7 @@ export type ToolDefinition = {
 };
 
 export const toolRegistry: ToolDefinition[] = [
+  { id: "image-metadata-editor", name: "Image Metadata Editor", description: "Inspect, remove, or add image metadata, credits, copyright, and descriptions without recompressing pixels.", category: "Image Tools", subcategory: "Image Optimization", path: "/image-metadata-editor", supportedFormats: ["JPG", "PNG", "WebP"], seoTitle: "Image Metadata Editor | Remove EXIF & GPS or Add Metadata", metaDescription: "View, remove, or add JPEG, PNG, and WebP metadata in your browser. Clear GPS and EXIF details or save title, author, copyright, and keywords.", status: "working" },
   { id: "latex-editor", name: "LaTeX Editor", description: "Write LaTeX with project files, real PDF compilation, templates, and a live preview.", category: "Utilities", subcategory: "Utilities", path: "/latex-editor", supportedFormats: ["LaTeX", "PDF", "ZIP"], seoTitle: "LaTeX Editor Online | Write, Compile & Preview PDF", metaDescription: "Create LaTeX projects online with a source editor, file manager, real pdfLaTeX compilation, PDF preview, and source ZIP downloads.", status: "working" },
   // --- Organize PDF ---
   {

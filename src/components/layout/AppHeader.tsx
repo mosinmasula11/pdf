@@ -50,7 +50,7 @@ const toolMenus = [
     groups: [
       { title: "Resize & optimize", toolIds: ["compress-image", "resize-image", "resize-image-to-custom-kb"] },
       { title: "Convert image", toolIds: ["image-to-ico", "svg-to-png", "image-converter", "webp-to-jpg"] },
-      { title: "Photo tools", toolIds: ["pass-photo-maker", "signature-resizer"] },
+      { title: "Photo tools", toolIds: ["image-metadata-editor", "pass-photo-maker", "signature-resizer"] },
     ],
   },
   {

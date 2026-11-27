@@ -23,6 +23,7 @@ const highPriorityToolPaths = new Set([
   "/image-to-ico",
   "/svg-to-png",
   "/image-converter",
+  "/image-metadata-editor",
   "/qr-code-generator",
   "/password-generator",
   "/api-client",
