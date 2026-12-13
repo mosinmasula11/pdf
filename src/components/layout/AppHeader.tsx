@@ -185,12 +185,14 @@ export function AppHeader() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  const filteredTools = searchQuery.trim()
+  const normalizedSearchQuery = searchQuery.trim().toLowerCase();
+  const filteredTools = normalizedSearchQuery
     ? toolRegistry.filter(
         (tool) =>
-          tool.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          tool.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          tool.category.toLowerCase().includes(searchQuery.toLowerCase())
+          tool.name.toLowerCase().includes(normalizedSearchQuery) ||
+          tool.description.toLowerCase().includes(normalizedSearchQuery) ||
+          tool.category.toLowerCase().includes(normalizedSearchQuery) ||
+          tool.id.toLowerCase().includes(normalizedSearchQuery)
       )
     : [];
 
