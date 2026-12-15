@@ -3,16 +3,21 @@
 :root {
   --background: #f8fafc;
   --foreground: #0f172a;
-  --brand: #6d28d9;
-  --brand-soft: #ede9fe;
-  --accent: #0ea5e9;
+  --brand: #7c3aed;
+  --brand-hover: #5a00c6;
+  --brand-soft: #f7edff;
+  --accent: #0284c7;
+  --surface-card: #ffffff;
+  --outline: #cbd5e1;
+  --outline-variant: #e2e8f0;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-display: var(--font-red-hat-text), "Red Hat Text", sans-serif;
+  --font-mono: var(--font-source-code-pro), "Source Code Pro", monospace;
 }
 
 html {
@@ -20,9 +25,16 @@ html {
 }
 
 body {
-  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-family: var(--font-instrument-sans), "Instrument Sans", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-red-hat-text), "Red Hat Text", Arial, sans-serif;
 }
 
 * {
@@ -49,7 +61,7 @@ input[type="file"]::file-selector-button {
 }
 
 input[type="file"]::file-selector-button:hover {
-  background: #5b21b6;
+  background: var(--brand-hover);
 }
 
 a {

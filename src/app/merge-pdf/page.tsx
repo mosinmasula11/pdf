@@ -6,14 +6,17 @@ export const metadata: Metadata = createToolMetadata("merge-pdf");
 
 export default function Page() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
-      <h1 className="text-4xl font-black tracking-tight text-slate-900">Merge PDF Files</h1>
-      <p className="mt-4 max-w-2xl text-lg text-slate-600">
-        Combine multiple PDFs in the correct order and download the final document instantly.
-      </p>
-      <div className="mt-8">
-        <MergePdfTool />
-      </div>
+    <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-8 sm:px-6 lg:px-8">
+      <section className="flex flex-col gap-2">
+        <h1 className="font-display text-[32px] font-bold leading-[38px] tracking-[-0.5px] text-[#0F172A] md:text-[44px] md:leading-[52px]">
+          Merge PDF Files
+        </h1>
+        <p className="max-w-2xl text-base leading-7 text-[#3F465C] sm:text-lg">
+          Combine multiple PDFs in the correct order and download the final document instantly.
+        </p>
+      </section>
+
+      <MergePdfTool />
     </div>
   );
 }

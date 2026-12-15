@@ -5,9 +5,9 @@ import { CurrencyFormatSelector } from "@/components/tools/CurrencyFormat";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A]">
       <AppHeader />
-      <main className="min-h-[calc(100vh-200px)]">
+      <main className="flex-1">
         <ToolBreadcrumb />
         <CurrencyFormatSelector />
         {children}

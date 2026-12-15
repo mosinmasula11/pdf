@@ -35,7 +35,7 @@ export default function HomePage() {
       href: "/pdf-tools",
       image: "/images/categories/pdf-tools.png",
       count: availableTools.filter((tool) => tool.category === "PDF Tools").length,
-      theme: "from-rose-50 to-orange-50",
+      badgeClass: "bg-[#F7EDFF] text-[#7C3AED]",
     },
     {
       name: "Image Tools",
@@ -43,7 +43,7 @@ export default function HomePage() {
       href: "/image-tools",
       image: "/images/categories/image-tools.png",
       count: availableTools.filter((tool) => tool.category === "Image Tools").length,
-      theme: "from-sky-50 to-violet-50",
+      badgeClass: "bg-[#E7F2FF] text-[#0284C7]",
     },
     {
       name: "Utility Tools",
@@ -51,45 +51,59 @@ export default function HomePage() {
       href: "/utility-tools",
       image: "/images/categories/utility-tools.png",
       count: availableTools.filter((tool) => tool.category === "Utilities").length,
-      theme: "from-violet-50 to-fuchsia-50",
+      badgeClass: "bg-[#EEF0FF] text-[#7C3AED]",
     },
   ];
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-      <section className="overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-sm">
+      <section className="overflow-hidden rounded-3xl border border-[#E2E8F0] bg-white shadow-sm">
         <div className="grid items-center lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <div className="px-6 py-8 sm:px-9 lg:py-10">
-              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-violet-200 bg-violet-50 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-violet-700 sm:text-xs">
-              <Sparkles className="h-3.5 w-3.5" />
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-[#F7EDFF] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#3F008E] sm:text-xs">
+                <Sparkles className="h-3.5 w-3.5 text-[#7C3AED]" />
                 Free, fast and private
               </div>
-              <h1 className="max-w-xl text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">
-                Your files. Your device. <span className="bg-gradient-to-r from-sky-500 via-violet-600 to-fuchsia-500 bg-clip-text text-transparent">Your tools.</span>
+              <h1 className="max-w-xl font-display text-4xl font-bold tracking-[-0.5px] text-[#0F172A] sm:text-5xl sm:leading-[56px]">
+                Your files. Your device.{" "}
+                <span className="text-[#7C3AED]">Your tools.</span>
               </h1>
-              <p className="mt-5 max-w-xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-[#3F465C] sm:text-lg sm:leading-8">
                 Convert, compress and manage PDFs and images with simple tools that run right in your browser.
               </p>
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                <label className="flex flex-1 items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 shadow-sm">
-                  <Search className="h-5 w-5 text-slate-400" />
-                  <input aria-label="Search all tools" placeholder="Search tools" className="w-full border-0 bg-transparent text-sm text-slate-800 outline-none placeholder:text-slate-400" />
+                <label className="flex flex-1 items-center gap-3 rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-4 py-2.5 focus-within:border-[#7C3AED] focus-within:bg-white focus-within:ring-2 focus-within:ring-[#7C3AED]/20">
+                  <Search className="h-5 w-5 text-[#3F465C]" />
+                  <input
+                    aria-label="Search all tools"
+                    placeholder="Search tools"
+                    className="w-full border-0 bg-transparent text-sm text-[#0F172A] outline-none placeholder:text-[#3F465C]/70"
+                  />
                 </label>
-                <Link href="/tools" className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-500 via-violet-600 to-fuchsia-500 px-5 py-3 font-semibold text-white shadow-lg shadow-violet-600/20 transition hover:brightness-105">
+                <Link
+                  href="/tools"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#7C3AED] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#5A00C6]"
+                >
                   Explore tools <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
 
-              <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-slate-500">
-                <span className="inline-flex items-center gap-1.5"><Shield className="h-3.5 w-3.5 text-emerald-600" />Files stay on your device</span>
-                <span className="inline-flex items-center gap-1.5"><Zap className="h-3.5 w-3.5 text-amber-500" />No account needed</span>
+              <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-[#3F465C]">
+                <span className="inline-flex items-center gap-1.5">
+                  <Shield className="h-3.5 w-3.5 text-[#15803D]" />
+                  Files stay on your device
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <Zap className="h-3.5 w-3.5 text-[#0284C7]" />
+                  No account needed
+                </span>
               </div>
             </div>
           </div>
 
-          <div className="relative min-h-72 bg-slate-100 sm:min-h-96 lg:min-h-[31rem]">
+          <div className="relative min-h-72 bg-[#F8FAFC] sm:min-h-96 lg:min-h-[31rem]">
             <Image
               src="/images/homepage-hero.webp"
               alt="MSYN Tools helps you manage PDFs and images with private file tools"
@@ -104,15 +118,17 @@ export default function HomePage() {
 
       <section className="mt-14">
         <div className="mb-6">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-violet-600">Browse by category</p>
-          <h2 className="mt-2 text-3xl font-bold text-slate-900">Find the right tool for the job</h2>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#7C3AED]">Browse by category</p>
+          <h2 className="mt-2 font-display text-[28px] font-bold tracking-[-0.25px] text-[#0F172A]">
+            Find the right tool for the job
+          </h2>
         </div>
         <div className="grid gap-5 md:grid-cols-3">
           {categories.map((category) => (
             <Link
               key={category.name}
               href={category.href}
-              className={`group flex min-h-48 items-center gap-4 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br ${category.theme} p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg`}
+              className="group flex min-h-48 items-center gap-4 overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white p-5 transition-all duration-150 hover:border-[#7C3AED] hover:shadow-md"
             >
               <Image
                 src={category.image}
@@ -123,10 +139,12 @@ export default function HomePage() {
                 className="h-24 w-24 shrink-0 object-contain transition group-hover:scale-105 sm:h-28 sm:w-28"
               />
               <div>
-                <div className="text-lg font-bold text-slate-900">{category.name}</div>
-                <p className="mt-1 text-sm leading-5 text-slate-600">{category.description}</p>
-                <div className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-violet-700">
-                  {category.count} tools <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+                <div className="text-lg font-semibold text-[#0F172A] group-hover:text-[#7C3AED]">
+                  {category.name}
+                </div>
+                <p className="mt-1 text-sm leading-5 text-[#3F465C]">{category.description}</p>
+                <div className={`mt-3 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold ${category.badgeClass}`}>
+                  {category.count} tools <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
                 </div>
               </div>
             </Link>
@@ -135,27 +153,31 @@ export default function HomePage() {
       </section>
 
       <section className="mt-16">
-        <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-violet-600">Popular tools</p>
-            <h2 className="mt-2 text-3xl font-bold text-slate-900">Most used utilities</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#7C3AED]">Popular tools</p>
+            <h2 className="mt-2 font-display text-[28px] font-bold tracking-[-0.25px] text-[#0F172A]">
+              Most used utilities
+            </h2>
           </div>
-          <Link href="/tools" className="inline-flex items-center gap-2 text-sm font-semibold text-violet-700">
+          <Link href="/tools" className="inline-flex items-center gap-2 text-sm font-semibold text-[#7C3AED] hover:text-[#5A00C6]">
             View all tools <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {featuredTools.map((tool) => (
             <ToolGridCard key={tool.id} tool={tool} />
           ))}
         </div>
       </section>
 
-      <section className="mt-16 rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
+      <section className="mt-16 rounded-3xl border border-[#E2E8F0] bg-white p-8 shadow-sm">
         <div className="mb-8 text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-violet-600">Why choose us</p>
-          <h2 className="mt-2 text-3xl font-bold text-slate-900">Built for privacy and speed</h2>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#7C3AED]">Why choose us</p>
+          <h2 className="mt-2 font-display text-[28px] font-bold tracking-[-0.25px] text-[#0F172A]">
+            Built for privacy and speed
+          </h2>
         </div>
         <div className="grid gap-5 md:grid-cols-3">
           {[
@@ -163,32 +185,35 @@ export default function HomePage() {
               title: "Local processing",
               description: "PDF and image tools process files in your browser. Translation sends extracted text to MyMemory only with your permission.",
               icon: Shield,
+              badgeClass: "bg-[#F7EDFF] text-[#7C3AED]",
             },
             {
               title: "No account needed",
               description: "Use the tools immediately without creating an account, password or profile.",
               icon: Zap,
+              badgeClass: "bg-[#E7F2FF] text-[#0284C7]",
             },
             {
               title: "Optimized workflow",
               description: "Fast, drag-and-drop tools with simple controls for mobile and desktop users.",
               icon: Scissors,
+              badgeClass: "bg-[#F7EDFF] text-[#7C3AED]",
             },
-          ].map(({ title, description, icon: Icon }) => (
-            <div key={title} className="rounded-3xl border border-slate-200 bg-slate-50 p-5">
-              <div className="mb-4 inline-flex rounded-2xl bg-white p-3 text-violet-600 shadow-sm">
+          ].map(({ title, description, icon: Icon, badgeClass }) => (
+            <div key={title} className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+              <div className={`mb-4 inline-flex rounded-xl p-2.5 ${badgeClass}`}>
                 <Icon className="h-5 w-5" />
               </div>
-              <h3 className="text-lg font-semibold text-slate-900">{title}</h3>
-              <p className="mt-2 text-sm leading-6 text-slate-600">{description}</p>
+              <h3 className="text-base font-semibold text-[#0F172A]">{title}</h3>
+              <p className="mt-2 text-sm leading-6 text-[#3F465C]">{description}</p>
             </div>
           ))}
         </div>
       </section>
 
       <section className="mt-16">
-        <h2 className="text-3xl font-bold text-slate-900">Available tools</h2>
-        <div className="mt-6 space-y-10">
+        <h2 className="font-display text-[28px] font-bold tracking-[-0.25px] text-[#0F172A]">Available tools</h2>
+        <div className="mt-6 space-y-12">
           {Object.entries(toolsByCategory).map(([category, tools]) => {
             const toolsBySubcategory = tools.reduce<Record<string, typeof tools>>((groups, tool) => {
               const subcategory = tool.subcategory ?? category;
@@ -199,15 +224,20 @@ export default function HomePage() {
 
             return (
               <section key={category}>
-                <h3 className="mb-5 text-2xl font-bold text-slate-900">{category}</h3>
+                <div className="mb-5 flex items-center justify-between border-b border-[#E2E8F0] pb-2.5">
+                  <h3 className="font-display text-2xl font-bold text-[#0F172A]">{category}</h3>
+                  <span className="font-mono text-xs text-[#3F465C] tabular-nums">{tools.length} tools</span>
+                </div>
                 <div className="space-y-7">
                   {Object.entries(toolsBySubcategory).map(([subcategory, subcategoryTools]) => (
                     <section key={subcategory}>
-                      <h4 className="mb-3 text-sm font-bold uppercase tracking-[0.14em] text-slate-500">
+                      <h4 className="mb-3 text-[13px] font-semibold uppercase tracking-wider text-[#7C3AED]">
                         {subcategory}
                       </h4>
-                      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                        {subcategoryTools.map((tool) => <ToolGridCard key={tool.id} tool={tool} />)}
+                      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        {subcategoryTools.map((tool) => (
+                          <ToolGridCard key={tool.id} tool={tool} />
+                        ))}
                       </div>
                     </section>
                   ))}
@@ -218,11 +248,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mt-16 rounded-[2rem] border border-slate-200 bg-slate-900 p-8 text-white shadow-sm">
+      <section className="mt-16 rounded-3xl border border-[#E2E8F0] bg-white p-8 shadow-sm">
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-violet-300">How it works</p>
-            <h2 className="mt-2 text-3xl font-bold">Create, adjust and download in minutes</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#7C3AED]">How it works</p>
+            <h2 className="mt-2 font-display text-[28px] font-bold tracking-[-0.25px] text-[#0F172A]">
+              Create, adjust and download in minutes
+            </h2>
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               {[
                 "Select a tool",
@@ -231,16 +263,21 @@ export default function HomePage() {
                 "Process locally",
                 "Download the result",
               ].map((step, index) => (
-                <div key={step} className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-3">
-                  <div className="flex h-8 w-8 items-center justify-center rounded-full bg-violet-500 text-sm font-bold">{index + 1}</div>
+                <div
+                  key={step}
+                  className="flex items-center gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm font-medium text-[#0F172A]"
+                >
+                  <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#7C3AED] text-xs font-semibold text-white">
+                    {index + 1}
+                  </div>
                   <span>{step}</span>
                 </div>
               ))}
             </div>
           </div>
-          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-5">
-            <h3 className="text-lg font-semibold">Trust and privacy</h3>
-            <ul className="mt-4 space-y-3 text-sm text-slate-200">
+          <div className="rounded-2xl border border-[#E2E8F0] bg-[#F7EDFF]/60 p-6">
+            <h3 className="text-base font-semibold text-[#0F172A]">Trust and privacy</h3>
+            <ul className="mt-4 space-y-3 text-sm text-[#3F465C]">
               <li>• Files stay on your device. Translation shares extracted text only with your permission.</li>
               <li>• No registration or login required.</li>
               <li>• No backend file uploads.</li>

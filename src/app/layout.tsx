@@ -1,18 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Instrument_Sans, Red_Hat_Text, Source_Code_Pro } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { siteConfig } from "@/lib/site-config";
 import { toolRegistry } from "@/lib/tool-registry";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const instrumentSans = Instrument_Sans({
+  variable: "--font-instrument-sans",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const redHatText = Red_Hat_Text({
+  variable: "--font-red-hat-text",
+  subsets: ["latin"],
+});
+
+const sourceCodePro = Source_Code_Pro({
+  variable: "--font-source-code-pro",
   subsets: ["latin"],
 });
 
@@ -324,7 +329,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   };
 
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    <html
+      lang="en"
+      className={`${instrumentSans.variable} ${redHatText.variable} ${sourceCodePro.variable} h-full antialiased`}
+    >
       <head>
         <meta name="google-adsense-account" content="ca-pub-6265353018392703" />
         <script
@@ -332,7 +340,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(globalStructuredData) }}
         />
       </head>
-      <body className="min-h-full bg-slate-50 text-slate-900">
+      <body className="min-h-full bg-[#F8FAFC] text-[#0F172A]">
         <SiteShell>{children}</SiteShell>
         <Analytics />
       </body>

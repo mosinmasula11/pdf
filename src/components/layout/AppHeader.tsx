@@ -207,8 +207,8 @@ export function AppHeader() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 border-b border-[#E2E8F0] bg-white">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           aria-label={`${siteConfig.brandName} home`}
@@ -245,10 +245,10 @@ export function AppHeader() {
                   aria-haspopup="true"
                   aria-expanded={isMenuOpen}
                   onClick={handleLinkClick}
-                  className={`inline-flex items-center gap-1 rounded-xl px-3 py-2.5 transition focus-visible:outline-2 focus-visible:outline-violet-600 ${
+                  className={`inline-flex items-center gap-1 rounded-lg px-3 py-2 transition focus-visible:outline-2 focus-visible:outline-[#7C3AED] ${
                     isMenuOpen
-                      ? "bg-slate-100 text-violet-700"
-                      : "hover:bg-slate-100 hover:text-violet-700"
+                      ? "bg-[#F7EDFF] text-[#7C3AED]"
+                      : "text-[#3F465C] hover:bg-[#F7EDFF] hover:text-[#7C3AED]"
                   }`}
                 >
                   {menu.label}
@@ -291,7 +291,7 @@ export function AppHeader() {
           <Link
             href="/tools"
             onClick={handleLinkClick}
-            className="rounded-xl px-3 py-2.5 transition hover:bg-slate-100 hover:text-violet-700"
+            className="rounded-lg px-3 py-2 text-[#3F465C] transition hover:bg-[#F7EDFF] hover:text-[#7C3AED]"
           >
             All tools
           </Link>
@@ -299,11 +299,11 @@ export function AppHeader() {
 
         {/* Desktop Search Bar */}
         <div ref={desktopSearchRef} className="relative hidden items-center gap-2 md:flex">
-          <label className="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-600 shadow-sm focus-within:border-violet-500 focus-within:bg-white focus-within:ring-2 focus-within:ring-violet-500/20">
-            <Search className="h-4 w-4 text-slate-400" />
+          <label className="flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-sm text-[#3F465C] focus-within:border-[#7C3AED] focus-within:bg-white focus-within:ring-2 focus-within:ring-[#7C3AED]/20">
+            <Search className="h-4 w-4 text-[#3F465C]" />
             <input
               aria-label="Search tools"
-              placeholder="Search tools..."
+              placeholder="Search 50+ tools..."
               value={searchQuery}
               onChange={(e) => {
                 setSearchQuery(e.target.value);

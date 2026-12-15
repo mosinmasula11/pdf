@@ -7,7 +7,7 @@ IF NOT EXIST ".git" git init
 
 REM Stage and commit
 git add .
-git commit -m "merge pdf issue fixed"
+git commit -m "redesing all pages"
 
 REM Set branch
 git branch -M main
